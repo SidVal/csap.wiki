@@ -19,3 +19,5 @@ Formato a usar en JSON para la lista de artículos relacionados:
        }
      ]
     }
+
+https://github.com/SidVal/csap/issues/1
